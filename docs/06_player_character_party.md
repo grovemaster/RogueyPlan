@@ -2,7 +2,7 @@
 
 > **Status:** v0.1 — high-level design
 > **Related docs:** 01 Pillars & Vision, 02 Core Concept, 03 Systems Overview,
-> 04 Turn & Combat, 07 Progression & Essence, Command Profiles
+> 04 Turn & Combat, 07 Progression & Essence, 11 Command Profiles & Overrides
 
 ## Purpose
 

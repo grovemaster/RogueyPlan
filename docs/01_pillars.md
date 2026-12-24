@@ -25,8 +25,8 @@ next," and party HP at a glance.
 ### Pillar 2 — The party is the player, but the player is the anchor
 You only directly control the main character. Everyone else acts from **command profiles** you
 author, with optional real-time command overrides. **When the main character dies, the save is
-gone.** Not just the run — the save. Gold, gear, recruits, story progression, unlocked content:
-all of it. Just like DCSS.
+gone.** Save-bound gold, gear, recruits, story progression, and town state are lost. Whether any
+account-level unlocks, such as starting-character benefits, can persist is still undecided.
 
 **Implication:** Profiles must be expressive enough to feel meaningful but simple enough to set
 up in seconds. Command overrides must feel like a tactical power-up, not a punishment for
@@ -59,6 +59,7 @@ and end.
 
 ## What this game IS
 - **True permadeath.** Main character death = save deleted. No "next save" continuation.
+  Whether any account-level unlocks exist outside the save remains undecided.
 - **Soft recovery within a save.** NPCs who die in the dungeon can often be re-recruited in
   town. Gold and gear are preserved across runs until the main character dies.
 - **Risk-forward meta progression.** Everything you build in town is wagered every time you

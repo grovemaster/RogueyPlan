@@ -26,8 +26,9 @@ Surviving companions and collected loot are brought back to town when the run en
 remains persistent until the main character dies. The player may then sell loot, repair or
 replace gear, recruit companions, modify party command profiles, and begin another expedition.
 
-If the main character dies, the run ends and the entire save is deleted. Town, gear, gold,
-recruits, story progress, and other persistent state are lost.
+If the main character dies, the run ends and the entire save is deleted. Save-bound town, gear,
+gold, recruits, story progress, and other persistent state are lost. Whether any account-level
+unlock, such as a starting-character benefit, can persist outside the save remains undecided.
 
 ## Player fantasy
 
@@ -113,6 +114,7 @@ The main character death rule is absolute:
 - Gold and gear are lost.
 - Recruits and progression are lost.
 - There is no soft-recovery, backup save, or later continuation.
+- Whether any account-level unlocks exist outside the save remains undecided.
 
 This rule applies to all game modes unless a separate explicit mode is formally approved.
 
@@ -142,7 +144,8 @@ An override should be:
 - Temporary or immediately actionable.
 - A meaningful tactical tool rather than a test of profile setup.
 
-The full profile schema is reserved for a separate systems document.
+The profile and override design is documented at a high level in
+11 Command Profiles & Overrides; exact rules are reserved for later specification.
 
 ## Turn budget
 

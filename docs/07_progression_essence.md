@@ -2,7 +2,7 @@
 
 > **Status:** v0.1 — high-level design
 > **Related docs:** 03 Systems Overview, 06 Player Character & Party, race profiles,
-> Command Profiles, Enemies & Threats, Loot & Equipment
+> 08 Enemies & Encounters, 09 Loot & Equipment, 11 Command Profiles & Overrides
 
 ## Purpose
 

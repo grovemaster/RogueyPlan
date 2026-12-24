@@ -1,8 +1,8 @@
 # Turn & Combat
 
 > **Status:** v0.1 — draft
-> **Related docs:** 03 Systems Overview, 07 Command Profiles, 08 Enemies & Threats,
-> 12 User Interface
+> **Related docs:** 03 Systems Overview, 08 Enemies & Encounters,
+> 11 Command Profiles & Overrides, User Interface
 
 ## Purpose
 
@@ -20,7 +20,8 @@ One normal round follows this order:
 3. The enemies act.
 4. The next round begins.
 
-The party has a maximum of five actors: the main character and four companions.
+Early in the story, the party has a maximum of five actors: the main character and four
+companions. Later, party size may increase to six total characters.
 
 The normal order is visible to the player and must not change without clear notification.
 
@@ -51,7 +52,8 @@ Every companion uses its assigned command profile to select behavior unless an o
 - Delays or suppresses an action.
 - Makes the companion eligible for a priority exception.
 
-The complete profile and override systems are documented in 07 Command Profiles.
+The profile and override systems are documented in
+11 Command Profiles & Overrides.
 
 ## Enemy phase
 
@@ -77,8 +79,9 @@ Such an exception is provisional and is subject to later definition. It must sat
 - No ability to bypass the entire round structure invisibly.
 - No complete removal of the main-character-first default.
 
-The profile document must define the circumstances, duration, resource cost, and turn-order
-result of priority overrides.
+The profile document must define the circumstances, duration, and turn-order result of priority
+overrides. Overrides are always available, but the commanded action may be physically impossible
+for the companion.
 
 ## Turn actions
 

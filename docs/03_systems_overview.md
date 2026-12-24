@@ -1,8 +1,8 @@
 # Systems Overview
 
 > **Status:** v0.1 — draft
-> **Related docs:** 01 Pillars & Vision, 02 Core Concept, 04 Turn & Combat, 05 Dungeon Structure,
-> 07 Command Profiles, 14 Scope, 15 Open Questions
+> **Related docs:** 01 Pillars & Vision, 02 Core Concept, 04 Turn & Combat, 05 Dungeon & Exploration,
+> 07 Progression & Essence, 11 Command Profiles & Overrides, 14 Scope, 15 Open Questions
 
 ## Purpose
 
@@ -57,7 +57,7 @@ turn-order behavior for every ability.
 
 Special override commands may, under certain circumstances, cause an eligible party member to act
 before the main character. Override timing and conditions will be defined in 04 Turn & Combat
-and 07 Command Profiles.
+and 11 Command Profiles & Overrides.
 
 The detailed initiative, action point, speed, reaction, and interrupt rules are not specified
 yet. The selected implementation must preserve the main pillar of legibility:
@@ -106,40 +106,20 @@ again to the same character.
 
 ## Companion command profiles
 
-Companion profiles translate broad player intent into automatic turn behavior.
+Companions join with a reasonable build-appropriate default profile. Profiles combine quick
+presets with customizable rules for role, positioning, target choice, resource use, and fallback
+behavior. Companion personality quirks affect how profile behavior is carried out.
 
-A profile should contain enough definition to make a companion useful without requiring
-micro-management of every action. It should allow the player to communicate priorities such as:
+The player can assign party members preferred positions in a 3-by-3 formation. It expresses
+intent rather than guaranteeing exact positioning: terrain, tactical needs, profiles, personality,
+and overrides may move a companion from their assigned position.
 
-- Preferred targets.
-- Preferred range or formation.
-- Defensive or offensive posture.
-- Ability and item use.
-- Healing priorities.
-- Pursuit and retreat boundaries.
-- Priority during situations involving the main character.
+Overrides are always available and can be configured to last for one action or a chosen number
+of turns, up to the end of combat. A companion may be unable to physically fulfill an override.
 
-An override is a direct player instruction that supersedes or temporarily modifies profile
-behavior. Some overrides may alter turn priority under restricted circumstances.
-
-Candidate profile concepts for refinement include:
-
-- **Balanced:** Use safe, generally effective actions and maintain the party formation.
-- **Defensive:** Protect the main character or designated allies, block, or retreat.
-- **Offensive:** Prioritize high-value enemies and spend resources aggressively.
-- **Ranged:** Maintain range and avoid enemy adjacency.
-- **Healer:** Prefer healing allies who meet defined health thresholds.
-- **Support:** Apply buffs, debuffs, positioning, or utility based on a priority list.
-- **Skirmisher:** Pursue isolated enemies or move through favorable terrain.
-- **Controlled:** Wait for direct override commands whenever possible.
-
-The final profile set should be:
-
-- Small enough to configure quickly.
-- Different enough to create meaningful tactical choices.
-- Visualized clearly in party and combat UI.
-
-Profile serialization, presets, and in-run editing will be defined later.
+Under specific circumstances, an override may cause a companion to act before the main
+character. The exact turn-priority rules and behavior schema belong in
+11 Command Profiles & Overrides and 04 Turn & Combat.
 
 ## Dungeon structure
 
@@ -333,36 +313,48 @@ belong in 09 Loot & Equipment.
 ## Town system
 
 Town is persistent within the life of the save. It is where the party prepares for the next
-dungeon run.
+dungeon run. Only a small portion of the city's population are dungeon adventurers; most
+citizens have other occupations. The town is intended to host many plot points and events, though
+specific plot content and character details are deferred.
 
 The planned town functions include:
 
 - Adventurer's Guild recruitment.
+- Mana-stone sales; the Adventurer's Guild is the only legal buyer.
 - Equipment purchases or upgrades.
-- Selling loot.
+- Selling other eligible loot to appropriate vendors.
 - Loot storage.
 - Companion management.
 - Command-profile setup.
+- Temple services, including expensive essence removal.
+- Inns, Holy Lands, blacksmiths, merchants, appraisers, the city guard, and a membership-based
+  auction house.
 - Dungeon entry.
 - Feature and town-service unlocking.
 
-Certain town services or areas must be unlocked by progression or story events. Depending on
-the player's race, some areas may be permanently inaccessible.
+The high-level layout has a central palace/noble area, a surrounding belt of four districts,
+eight larger outer districts, and eight notable points along the city's edge: two gates and six
+Holy Lands. Each race except Draconians has a Holy Land; one is abandoned. The player may enter a
+Holy Land only if they belong to its race. The noble area requires nobility or an invitation.
+Some additional services or areas may be unlocked or race-restricted.
 
-Race-specific content rules must be defined clearly so they create meaningful identity without
-making the game unfair or difficult to understand.
+The initial town scope is to support cashing in loot, upgrading equipment, managing and
+recruiting the party, and preparing for another dungeon run. Exact maps, plot points, named
+characters, and service procedures belong in 10 Town & Between-Run Progression.
 
 ## Permadeath and save deletion
 
-Town, gold, gear, recruits, progression, and unlocked content persist across dungeon runs until
-the main character dies.
+Save-bound town, gold, gear, recruits, progression, and unlocked content persist across dungeon
+runs until the main character dies.
 
 If the main character dies:
 
 - The current save is deleted.
 - The player cannot continue in town.
-- Gold, gear, essences, recruits, progression, and unlocked content are lost.
+- Save-bound gold, gear, essences, recruits, progression, and town state are lost.
 - No meta-currency or save backup preserves a partial continuation.
+- Some account-level unlocks, such as starting-character benefits, may persist; whether any such
+  unlocks exist remains undecided.
 
 If a companion reaches zero HP:
 
