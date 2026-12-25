@@ -2,7 +2,8 @@
 
 > **Status:** v0.1 — high-level design
 > **Related docs:** 03 Systems Overview, 04 Turn & Combat,
-> 06 Player Character & Party, 08 Enemies & Encounters
+> 06 Player Character & Party, 08 Enemies & Encounters,
+> 12 Player Experience & Interface
 
 ## Purpose
 

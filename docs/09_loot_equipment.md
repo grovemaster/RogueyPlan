@@ -3,7 +3,8 @@
 > **Status:** v0.1 — high-level design
 > **Related docs:** 03 Systems Overview, 05 Dungeon & Exploration,
 > 06 Player Character & Party, 07 Progression & Essence, 08 Enemies & Encounters,
-> [10 Town & Between-Run Progression](10_town_between_runs.md)
+> [10 Town & Between-Run Progression](10_town_between_runs.md),
+> 12 Player Experience & Interface
 
 ## Purpose
 

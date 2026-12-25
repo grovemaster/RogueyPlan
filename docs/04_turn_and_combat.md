@@ -2,7 +2,7 @@
 
 > **Status:** v0.1 — draft
 > **Related docs:** 03 Systems Overview, 08 Enemies & Encounters,
-> 11 Command Profiles & Overrides, User Interface
+> 11 Command Profiles & Overrides, 12 Player Experience & Interface
 
 ## Purpose
 
