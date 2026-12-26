@@ -2,7 +2,7 @@
 
 > **Status:** v0.1 — high-level design
 > **Related docs:** 01 Pillars & Vision, 02 Core Concept, 03 Systems Overview,
-> 04 Turn & Combat
+> 04 Turn & Combat, 13 World & Narrative
 
 ## Purpose
 
@@ -26,13 +26,22 @@ layout-level variation is used remains open for later design.
 - Every dungeon run begins on floor 1.
 - A run may end on any floor when its turn budget expires.
 - The party's strength and decisions determine how far it can explore within that budget.
-- The dungeon resets between runs.
+- Current expedition design says the dungeon resets between runs.
+- The world setting says the Dungeon opens once a month at nine Dimension Squares and resets
+  monthly. This resets the Dungeon, not the adventurers. The relationship between this monthly
+  reset and the between-run reset is unresolved.
+- All adventurers enter the same Dungeon, including those who enter through different Dimension
+  Squares, and may encounter one another there.
 - The timer-expiry extraction returns surviving party members to town and preserves the save.
 - Main-character death remains true permadeath and deletes the save.
 
-The reset applies to the dungeon's run state. Whether each randomly selected vault is
-re-selected on every run, and which other discoveries persist outside the dungeon, are detailed
-rules to define later.
+The reset applies to dungeon state, not adventurers. Whether the monthly reset is the same reset
+as the between-run reset, and whether each randomly selected vault is re-selected on every run,
+remain to be defined. See 13 World & Narrative for the setting premise.
+
+The Dungeon is shared by adventurers rather than being a separate instance for each party.
+Rules for how parties interact, whether they can cooperate or obstruct one another, and how
+shared changes to the Dungeon are handled remain to be defined.
 
 ## Floors and portals
 

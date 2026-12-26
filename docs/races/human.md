@@ -5,16 +5,17 @@
 
 ## Society
 
-Humans are the dominant race in the city. The King and the state administration are human.
-Members of other races have been admitted into the nobility, but they remain a discriminated
-minority with no real influence over the exercise of power.
+Humans are the dominant race in the city. The King and the state administration are human. At
+the beginning of the game, all nobles are human or Draconian, and most are human. Non-human
+citizens remain a discriminated minority with little influence over the exercise of power.
 
-Human privilege does not mean an easy life for ordinary humans. Everyone is subject to an annual
-tax beginning at age 20. The amount increases with age, is calculated based on both age and race,
-and stops increasing after reaching a maximum. Failure to pay results in execution.
+Human privilege does not mean an easy life for ordinary humans. Citizens other than Draconians are subject to an expensive annual tax beginning at age 20;
+non-humans pay more than humans. The amount increases each year for five years before capping
+out, though whether that increase period may be longer remains undecided. Failure to pay
+results in execution.
 
-The tax is a social and state system, not an innate human racial trait. Its detailed rates,
-administration, and consequences belong in the world, narrative, and town designs.
+The tax is a social and state system, not an innate human racial trait. Its due date, exchange
+fees, administration, and other rules are defined in 13 World & Narrative.
 
 ## Racial traits
 

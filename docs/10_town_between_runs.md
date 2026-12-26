@@ -2,7 +2,8 @@
 
 > **Status:** v0.1 — high-level design
 > **Related docs:** 01 Pillars & Vision, 03 Systems Overview, 05 Dungeon & Exploration,
-> 06 Player Character & Party, 07 Progression & Essence, 09 Loot & Equipment
+> 06 Player Character & Party, 07 Progression & Essence, 09 Loot & Equipment,
+> 13 World & Narrative
 
 ## Purpose and current scope
 
@@ -28,6 +29,11 @@ The town is also expected to be a major narrative setting, with many plot points
 eventually taking place there. The specific plots, characters, and event progression are outside
 the current high-level service design.
 
+The setting establishes that living beings cannot leave town, that the Dungeon is its unique
+source of valuable Dungeon goods, and that mana stones back local currency and can be
+transmuted into necessities. Town also has a separate settlement beneath it, provisionally
+called Below Town. These world rules are detailed in 13 World & Narrative.
+
 ## High-level city structure
 
 The planned city layout has three broad layers:
@@ -42,7 +48,9 @@ six Holy Lands form eight notable edge locations.
 
 Each race except Draconians has a Holy Land, corresponding to the six planned non-Draconian
 races. One Holy Land is abandoned. Its history and narrative significance are intentionally
-reserved for a later plot design.
+reserved for a later plot design. At the beginning of the game, all nobles are humans or
+Draconians; most are human. Broader race and political context is documented in
+13 World & Narrative.
 
 This is a structural concept, not a finalized map. Exact boundaries, routes, building placement,
 district names, and visual design will be developed later.

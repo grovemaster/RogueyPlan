@@ -1,7 +1,7 @@
 # Core Concept
 
 > **Status:** v0.1 — draft
-> **Related docs:** 01 Pillars & Vision, 14 Scope, 15 Open Questions
+> **Related docs:** 01 Pillars & Vision, 13 World & Narrative, 14 Scope, 15 Open Questions
 
 ## Working title
 
@@ -206,7 +206,7 @@ must be decided before companion recruitment and death are implemented.
 
 Every run is required to have a recognizable beginning, middle, and end:
 
-1. **Beginning:** leave town and enter with the equipment and tactics prepared.
+1. **Beginning:** enter the Dungeon from town with the equipment and tactics prepared.
 2. **Middle:** explore, engage threats, acquire choices, and spend turns toward a goal.
 3. **End:** extract with rewards, exhaust the turn budget, or die.
 

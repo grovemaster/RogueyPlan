@@ -2,7 +2,8 @@
 
 > **Status:** v0.1 — draft
 > **Related docs:** 01 Pillars & Vision, 02 Core Concept, 04 Turn & Combat, 05 Dungeon & Exploration,
-> 07 Progression & Essence, 11 Command Profiles & Overrides, 14 Scope, 15 Open Questions
+> 07 Progression & Essence, 11 Command Profiles & Overrides, 13 World & Narrative,
+> 14 Scope, 15 Open Questions
 
 ## Purpose
 
@@ -123,8 +124,12 @@ character. The exact turn-priority rules and behavior schema belong in
 
 ## Dungeon structure
 
-The dungeon has 15 floors with branching routes. Every run begins on floor 1, and the dungeon
-resets between runs. Runs may end on any floor when the turn budget expires; a party's strength
+The dungeon has 15 floors with branching routes. Every run begins on floor 1, and current
+expedition design says the dungeon resets between runs. The world setting also establishes a
+monthly opening and reset at nine Dimension Squares; this resets the Dungeon, not its
+adventurers. All adventurers enter the same Dungeon, including those who use different Dimension
+Squares, and may encounter one another. How the monthly reset relates to the between-run reset
+remains unresolved. Runs may end on any floor when the turn budget expires; a party's strength
 and decisions affect how far it can progress.
 
 Floors are primarily authored, with selected randomly included or omitted elements such as
