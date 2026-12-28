@@ -42,6 +42,54 @@ The Dungeon produces goods valuable for trade. Mana stones are the most common v
 resource, and every defeated enemy drops a mana stone corresponding to its tier under the
 existing loot rules. Other Dungeon-exclusive items also enter the town's economy.
 
+## Adventurers in the shared Dungeon
+
+Adventurers from different parties share the Dungeon and may encounter one another, regardless
+of which Dimension Square they used to enter. How an encounter unfolds varies by party and
+situation; other adventurers are not uniformly allies or enemies.
+
+Possible encounters include social contact, cooperation against a threat, temporary alliances,
+obstruction, combat, and rescuing adventurers in danger. These are possibilities for the full
+game, not actions available from every party in every encounter. Trade and competition for
+Dungeon rewards are not established encounter requirements.
+
+The full game may feature both named parties that recur and changing groups of adventurers. The
+game remains single-player. Encounters may be a mix of authored meetings for planned story beats
+and dynamic appearances by other parties.
+
+Most of the time, other parties use deterministic scheduling or authored routes: they occupy fixed
+planned positions or follow simple sequences between rooms or floors. Some events, quests, and
+plot points may instead use time-based appearances or responsive placement that adapts to player
+location or story state. Selected special events may use full independent party simulation, with
+another party pursuing Dungeon goals and able to interact with the player or state of the Dungeon
+beyond scripted appearances.
+
+The party roster, scheduling rules, special-event triggers, what determines a party's condition
+when it is encountered, whether an alliance can be ended or refused, and the consequences of
+aid, obstruction, or combat remain to be designed.
+
+For most named and changing parties, tactical relationships should use a persistent
+friendly-neutral-hostile attitude toward the player. A party's attitude may change with player
+actions, reputation, and fame. Attacking or obstructing a party may make it hostile, while rescue
+or cooperation may improve or establish a more favorable attitude.
+
+Town law prohibits attacking or stealing from other adventuring parties and provides severe
+punishments if offenders are discovered. Most parties therefore keep their distance or interact
+only in limited circumstances. Plunderer groups are an explicit exception: they kill or steal
+from other parties. Acting in lawful self-defense against a plunderer is legal.
+
+Crime against another party is primarily a detection problem. If the player commits violence or
+theft without credible witnesses, there may be no immediate legal consequence. Repeated
+patterns—especially selling identifiable victim possessions, leaving evidence, or creating
+witness reports—can trigger a legal investigation after return to town. Consequences should
+combine immediate party attitudes and Dungeon retaliation with later town justice and reputation
+when an offense is discovered.
+
+Most normal encounters should use a short interaction menu with options appropriate to the
+party and situation, such as social contact, cooperation, obstruction, or combat. Some special
+parties may use unique interaction models—for example, a scene that introduces a quest or a
+plot-specific response—rather than the normal menu.
+
 Dead bodies cannot be brought out of the Dungeon without translocation-disruption magic. Only a
 mage can cast this magic. Certain enchanted boxes can apply the effect to their contents. The
 limits, duration, and practical uses of this magic remain open.
@@ -184,6 +232,8 @@ These are premises and tensions, not a finalized plot or prescribed resolution.
 - How precisely are the boundary's size, edge cases, and effects established?
 - How does the monthly Dungeon opening relate to entry times, turn budgets, and extraction?
 - How do adventurers' actions and encounters with one another work inside the shared Dungeon?
+- What are the rules and consequences for cooperation, temporary alliances, obstruction, combat,
+  and rescue between adventuring parties?
 - What are the nine Dimension Squares, and how do they relate to districts and Below Town?
 - What can reset in the Dungeon while its monthly schedule and existing run rules are respected?
 - Who performs mana-stone transmutation, and what are the exact tier thresholds, yields, and

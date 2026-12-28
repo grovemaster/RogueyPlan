@@ -40,8 +40,23 @@ as the between-run reset, and whether each randomly selected vault is re-selecte
 remain to be defined. See 13 World & Narrative for the setting premise.
 
 The Dungeon is shared by adventurers rather than being a separate instance for each party.
-Rules for how parties interact, whether they can cooperate or obstruct one another, and how
-shared changes to the Dungeon are handled remain to be defined.
+Parties may encounter one another socially, cooperate, form temporary alliances, obstruct one
+another, fight, or rescue adventurers in danger. Most encounters use fixed positions or simple
+authored routes; events, quests, and plot points may use timed appearances or responsive
+placement. Selected special events may use full independent behavior for other parties. Which
+interactions occur varies by party and situation. Detailed behavior and consequences, as well as
+how shared changes to the Dungeon are handled, remain to be defined. See 13 World & Narrative.
+
+Most normal encounters should present a short interaction menu appropriate to the situation.
+Special named parties or plot encounters may use a unique interaction model, such as a dialogue
+scene that introduces a quest.
+
+Other parties normally maintain a friendly, neutral, or hostile attitude toward the player.
+Fame and player choices can alter that attitude. Town law prohibits attacking or stealing from
+other parties, except that lawful self-defense against groups that plunder adventurers is
+permitted. Witnessless Dungeon crimes may have no immediate legal consequence, but repeated
+patterns or identifiable loot can create evidence and trigger an investigation or punishment
+after the party returns to town.
 
 ## Floors and portals
 
