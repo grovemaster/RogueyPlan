@@ -90,6 +90,24 @@ party and situation, such as social contact, cooperation, obstruction, or combat
 parties may use unique interaction models—for example, a scene that introduces a quest or a
 plot-specific response—rather than the normal menu.
 
+## Other-party combat behavior
+
+Most named and special parties require individual combat setups. They may have unique dialogue,
+goals, AI priorities, formations, abilities, reactions, or rules tied to an encounter or story
+state.
+
+Many changing or minor parties may use simpler faction behavior. A common
+**unaffiliated** faction profile should provide a reusable baseline for parties that do not belong
+to a named faction or special arrangement. Other reusable faction profiles may cover plunderers,
+guild parties, or town-linked groups.
+
+The unaffiliated profile should observe an approaching player party, communicate or take a
+warning/request where appropriate, and respond according to the player's first actions. It is
+not automatically hostile or required to avoid the encounter entirely.
+
+The exact combat behavior, AI targets, cooperation rules, and ability use for party factions
+remain to be designed.
+
 Dead bodies cannot be brought out of the Dungeon without translocation-disruption magic. Only a
 mage can cast this magic. Certain enchanted boxes can apply the effect to their contents. The
 limits, duration, and practical uses of this magic remain open.

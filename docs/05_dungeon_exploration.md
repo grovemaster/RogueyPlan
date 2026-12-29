@@ -51,6 +51,12 @@ Most normal encounters should present a short interaction menu appropriate to th
 Special named parties or plot encounters may use a unique interaction model, such as a dialogue
 scene that introduces a quest.
 
+Other-party combat should use a mixed model. Named or special parties should receive individual
+combat setups, including encounter-specific goals and behavior. Minor or changing parties may
+use simpler faction behavior, with an **unaffiliated** profile serving as a reusable baseline.
+The unaffiliated profile observes and responds; it does not assume the player party is hostile
+or automatically initiate combat.
+
 Other parties normally maintain a friendly, neutral, or hostile attitude toward the player.
 Fame and player choices can alter that attitude. Town law prohibits attacking or stealing from
 other parties, except that lawful self-defense against groups that plunder adventurers is
