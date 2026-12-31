@@ -20,9 +20,12 @@ focuses on supporting the between-run loop. Detailed plot integration, named cha
 individual quests, and a complete town layout will be planned later.
 
 Town is an absolute monarchy under a King, with a Privy Council that advises but does not
-approve policy. The proposed succession law, noble hierarchy, and royal military structure are
-documented in 13 World & Narrative; their fit with the town's confinement and the three
-neighboring countries remains unresolved.
+approve policy. Day-to-day administration uses a Crown bureaucracy, with defined civic roles
+available to nobles; the King decides appointments, though noble houses may nominate candidates.
+The City Guard has district commanders in a chain of command answering to the King and is separate
+from the Royal Army and noble household troops. District courts and a higher town court handle
+local justice. The proposed succession law, noble hierarchy, military structure, and further
+government details are documented in 13 World & Narrative.
 
 ## The town as a living city
 

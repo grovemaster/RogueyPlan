@@ -201,6 +201,33 @@ includes is unresolved because the town is confined and three neighboring countr
 The Privy Council is provisionally composed of five to seven dukes and advisors. Its membership,
 appointment process, and regular procedures remain open.
 
+### Civil administration
+
+Town administration uses a hybrid model: Crown departments and a continuing bureaucracy handle
+day-to-day government, while nobles may hold defined civic roles and exercise limited oversight.
+Noble influence does not create an automatic right to govern a district by title.
+
+Career bureaucrats can advance through the administrative hierarchy. The King makes appointments
+to offices; noble houses may nominate candidates, but the King decides whether to appoint them.
+Exact departments, qualifications, and the civic responsibilities assigned to nobles remain
+open.
+
+### City Guard
+
+The City Guard is a town law-enforcement institution with district commanders. Those commanders
+report through a higher command structure to a senior authority who answers to the King. The
+City Guard is separate from the Royal Army and from nobles' private household troops.
+
+The precise chain of command, jurisdiction, investigative authority, and relationship to the
+courts remain to be defined.
+
+### Courts
+
+Justice is administered through district courts and a higher town court. District courts handle
+local cases; the higher court hears appeals and serious cases. The distinction between
+investigation, arrest, trial, and sentencing, and whether the King personally has final review
+over judgments, remain open.
+
 ### Succession: the Law of the Close Heir
 
 The proposed succession rule is male-preference primogeniture with a proximity exception:
@@ -370,6 +397,12 @@ These are premises and tensions, not a finalized plot or prescribed resolution.
   currency conversion?
 - What are the three countries, and what are their political systems and relationships?
 - How do the kings of town and Below Town govern, and what is their relationship?
+- What civic portfolios or local oversight roles can nobles hold under the hybrid administration?
+- Which offices exist in the Crown bureaucracy, and what qualifications govern advancement and
+  appointment?
+- What is the City Guard's exact chain of command and jurisdiction?
+- How are district courts and the higher town court staffed, and what is the King's role in
+  appeals or final review?
 - What is the exact age window in the Law of the Close Heir, and when/how is an heir formally
   named?
 - What is the age of majority, and what counts as having produced an heir?
