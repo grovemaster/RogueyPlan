@@ -184,6 +184,116 @@ scales, but open corruption that threatens a noble's position is difficult to su
 Especially among titled nobles, competence at their duties is common. At higher levels of power,
 the maxim “Those in power have no friends, only interests” increasingly applies.
 
+## Town royal government and nobility
+
+### The Crown
+
+Town is an absolute monarchy. Succession is governed by law rather than requiring noble approval;
+great nobles have no formal veto over a successor's accession. The monarch may overrule the
+Privy Council, which advises but does not approve policy.
+
+The proposed structure gives the King the single largest army in the realm. The royal army
+belongs to the Crown, not to the nobles who command its units. Senior military appointments are
+made by the King and can be revoked at the King's pleasure. In practice, removing a long-serving
+commander is a major political act rather than a routine personnel change. What “the realm”
+includes is unresolved because the town is confined and three neighboring countries claim it.
+
+The Privy Council is provisionally composed of five to seven dukes and advisors. Its membership,
+appointment process, and regular procedures remain open.
+
+### Succession: the Law of the Close Heir
+
+The proposed succession rule is male-preference primogeniture with a proximity exception:
+
+- The eldest child is normally the heir.
+- When the heir is a daughter and a younger brother is within a close-age window, the brother
+  displaces her. The window is provisionally described as three to five years; its exact length
+  is not settled.
+- The age window is checked once, when the heir is formally named. Later birthdays do not
+  change the determination.
+- Twins are included: a boy born minutes after his twin sister is within the window and displaces
+  her.
+
+A displaced sister's claim may revive if her brother dies without ever producing an heir. The
+birth of the brother's child extinguishes her claim permanently, even if that child does not
+survive. If the brother is a minor when he succeeds, the sister serves as regent until he comes
+of age; if he dies before then without having produced an heir, she inherits directly.
+
+The succession rule applies to the throne, not automatically to noble fiefs. A duchy may pass to
+a duchess even where the Crown's succession rule would favor a male relative.
+
+### Regency and succession politics
+
+When a minor brother succeeds and his sister becomes regent, the great nobles negotiate the
+regency's terms. A proposed arrangement gives the regent formal authority while requiring the
+agreement of at least three of five dukes for major decisions. This is a political proposal, not
+a settled constitutional limit; it must be reconciled with the monarchy's absolute authority and
+the council's advisory status.
+
+The succession creates political pressure around the named heir's marriage and children. Nobles
+may favor the brother's line or the sister's revived claim. A disputed birth, question of
+legitimacy, or child who dies shortly after birth can become a political crisis. Witnesses from
+great houses, a formal declaration, or a waiting period have been suggested as possible ways to
+verify a birth, but none is yet established.
+
+### Noble hierarchy and obligations
+
+The provisional hierarchy is:
+
+- **Dukes and duchesses:** Four to eight great nobles, direct vassals of the Crown, each holding
+  a duchy. A duke may have three to six count-level vassals.
+- **Counts and earls:** Twelve to twenty-four count-level nobles, generally vassals of a duke,
+  with some directly holding border marches from the Crown. They hold counties.
+- **Barons and baronesses:** Dozens of holders of baronies, each provisionally comprising a
+  town and surrounding farmland.
+- **Knights:** Landed or household retainers. They are commoners of rank, socially above
+  commoners but not titled nobility.
+
+The monarch is lord paramount; noble fiefs are ultimately held from the Crown. Proposed
+obligations include annual payments, attendance at court, local justice and administration, and
+providing knights in wartime. The exact obligations and whether they apply to the town's noble
+houses, external territories, or both remain to be resolved.
+
+### Noble and royal military forces
+
+A noble's military influence has two sources:
+
+1. **Royal command:** A Crown-owned force commanded by an appointed noble. The King may reassign
+   the command; the troops remain the King's.
+2. **Household troops:** A private retinue maintained at the noble's expense and personally
+   loyal to that noble.
+
+Provisional household-force ranges:
+
+| Rank | Peacetime | Wartime raising |
+|---|---:|---:|
+| Duke | 100–300 | 300–800 |
+| Count or earl | 30–100 | 100–300 |
+| Baron | 5–30 | 30–100 |
+| Knight | 3–10 | 10–30 |
+
+Proposed royal command offices include a High Constable (commander-in-chief), a Marshal
+(second-in-command responsible for logistics, discipline, and cavalry), field commanders, and
+garrison commanders. These are appointments at the King's pleasure, not hereditary offices.
+
+The Crown's larger standing force and control of appointments give it structural advantages.
+The Crown nevertheless depends on competent commanders and local cooperation. Noble household
+troops remain loyal to their own lords, so coordinated dukes can create substantial political
+and military pressure.
+
+### The town's confinement and the limits of the model
+
+The army structure above is provisional and must fit the established boundary: living beings
+cannot leave town, and even an invading army that enters cannot withdraw. The royal army and
+noble forces may defend or exercise power within town, but any external realm-wide campaigns,
+forces stationed beyond the boundary, or military obligations requiring people to leave town
+would conflict with the setting unless separately explained.
+
+The relative authority of the town's King, the three neighboring countries that all claim
+dominion, the town's internal territories, and any duchies or counties is not yet defined. The
+military scale and feudal geography should not be treated as finalized until those relationships
+are planned.
+
 ## Taxation and lending
 
 A past king instituted cruel population-control policies that continue to shape town life.
@@ -260,6 +370,17 @@ These are premises and tensions, not a finalized plot or prescribed resolution.
   currency conversion?
 - What are the three countries, and what are their political systems and relationships?
 - How do the kings of town and Below Town govern, and what is their relationship?
+- What is the exact age window in the Law of the Close Heir, and when/how is an heir formally
+  named?
+- What is the age of majority, and what counts as having produced an heir?
+- How are disputed births, legitimacy, and a child who dies shortly after birth verified?
+- How does the proposed three-of-five ducal regency condition fit the absolute monarchy and
+  advisory Privy Council?
+- How many great nobles and titled nobles are there, and how do their fiefs relate to the town,
+  the three neighboring countries, and the boundary?
+- What are the King’s army size and composition, and what military activity is possible without
+  town residents leaving?
+- Which feudal obligations are actually required of titled nobles?
 - What are the details of tax amounts, progression, enforcement, and the coming-of-age ceremony?
 - What institutions provide loans, and how do clan guarantees and collateral work?
 - How does the setting portray and apply the temples' shared doctrine on homosexuality?

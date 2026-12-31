@@ -19,6 +19,11 @@ The town contains multiple locations, occupations, and communities, but the firs
 focuses on supporting the between-run loop. Detailed plot integration, named characters,
 individual quests, and a complete town layout will be planned later.
 
+Town is an absolute monarchy under a King, with a Privy Council that advises but does not
+approve policy. The proposed succession law, noble hierarchy, and royal military structure are
+documented in 13 World & Narrative; their fit with the town's confinement and the three
+neighboring countries remains unresolved.
+
 ## The town as a living city
 
 Only a small portion of the population consists of adventurers who enter the dungeon. Most
