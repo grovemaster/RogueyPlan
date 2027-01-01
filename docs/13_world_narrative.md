@@ -209,8 +209,77 @@ Noble influence does not create an automatic right to govern a district by title
 
 Career bureaucrats can advance through the administrative hierarchy. The King makes appointments
 to offices; noble houses may nominate candidates, but the King decides whether to appoint them.
-Exact departments, qualifications, and the civic responsibilities assigned to nobles remain
-open.
+Lower-ranking career bureaucrats may advance as far through the organization as their ability
+allows. Exact qualifications and the civic responsibilities assigned to nobles remain open.
+
+The planned central offices include:
+
+- **Records & Census:** Maintains citizen census data, including age and coming-of-age records.
+- **Revenue & Treasury:** Assesses and tracks taxes and manages Crown finances. It coordinates
+  with the Adventurer's Guild over the purchase of mana stones.
+- **Food & Supply:** Oversees town food and necessary-goods supply; detailed powers are open.
+- **Works & Water:** Oversees public works, water, and related infrastructure; detailed powers
+  are open.
+- **Justice Administration:** Supports the administration of district courts and the higher
+  town court; it does not replace the courts' role in deciding cases.
+- **Royal Household:** Handles affairs of the royal household; its exact remit is open.
+
+District Administrative Offices provide local government, with fourteen offices planned (for
+example, a Zone 14 Administrative Office in Bifron). The town map currently defines a central
+area, four belt districts, and eight outer districts. How the fourteen offices map to those
+areas, and whether Below Town has a separate administrative office, remain unresolved.
+
+### Specialized Crown agencies
+
+The **Dimension Square Inspection Office** is a standalone Crown agency. It manages the monthly
+openings at the Dimension Squares, issues entry documents and explorer identification tags, and
+administers access rules set by the King rather than setting those rules itself. It uses
+Adventurer's Guild party-registration records for ordinary entry administration. A first-time
+party may enter without prior paperwork; its members are registered with the Guild after
+returning to town to cash out mana stones. Guild registration is used for standard entry
+documents on subsequent expeditions, though limited exceptions remain possible. The exact
+documents and exception process remain to be defined.
+
+The **Adventurer's Guild** is part of the Crown bureaucracy, though it is less closely connected
+to the Royal Court than some other agencies. It registers persistent party rosters and offers
+adventurer services. Registration is not legally required to enter the Dungeon, but it is
+practically important: it is used by the Dimension Square Inspection Office, is required for
+some Guild services, and makes it feasible to obtain a substantial amount of mana stones during
+a run. First-time adventurers can enter without registration and are registered when they return
+to cash out mana stones.
+
+The Guild is the only legal buyer of adventurers' mana stones. Adventurers are paid according to
+the total weight of the mana stones they sell, using a fixed value per unit of weight rather
+than a tier-by-tier price spread. Higher-tier stones are larger and heavier, so their greater
+weight produces a higher payment. The established non-human exchange fee, including for
+Draconians beginning with their second year of taxation, is the specified exception to the
+standard weight-based payment.
+
+The Guild promptly sells the stones it buys to the Treasury to replenish the funds used for
+adventurer payments. The Guild also earns revenue from paid services and uses its income to pay
+its employees, such as clerks; Guild employees are not the adventurers who enter the Dungeon.
+The exact Treasury remittance price, funding process, and service fees remain open.
+
+Potential paid Guild services include recruitment, storage, training, registration, expedition
+services, and the companionship spell. Registration is required for certain Guild services, with
+the exact list to be determined later.
+
+The Guild's **companionship spell** ensures all registered members of a party appear together
+when they enter the Dungeon. Without it, party members are normally placed at random locations
+throughout Floor 1. Adventurers may purchase the spell for an individual expedition or prepay
+for a chosen term, such as six months, so it is automatically provided during that period.
+
+### Crown security and military organizations
+
+Two covert offices are planned: one focused on nobles and one serving the rest of the
+population. The noble-focused office is a prestigious organization that investigates nobles.
+The general office has distinct divisions for intelligence, secret-police work, and
+infiltration/assassination under shared authority. The secret-police division rarely makes
+arrests itself in order to protect its secrecy. Their jurisdictions, oversight, and relationship
+to the City Guard remain to be defined.
+
+The Royal Army includes numbered Royal Guard units, such as the First Royal Guard and Second
+Royal Guard. Their specific duties and relationship to the broader Royal Army remain open.
 
 ### City Guard
 
@@ -325,11 +394,24 @@ are planned.
 
 A past king instituted cruel population-control policies that continue to shape town life.
 
-At age 20, citizens become subject to an expensive annual tax, except that Draconians are
-exempt. The tax is due on the first day of the month of the citizen's coming-of-age anniversary,
-giving the citizen twelve months to prepare. The amount increases each year for five years and
-then caps out; whether the increase continues beyond five years is undecided. The same cap-out
-period applies to all races other than Draconians.
+Citizens automatically come of age in the month they turn 20. This status is not legally
+dependent on holding a ceremony. Each race has its own cultural coming-of-age customs:
+non-human races hold a shared ceremony for their members who have just turned 20, while human
+ceremonies vary by social standing and living circumstances. Nobles may hold private ceremonies;
+orphans have public ceremonies; and a household may hold a ceremony at home or in a public
+place. The Royal Court has census data identifying who has and has not come of age.
+
+Coming of age permits a citizen to hold a job independently. Before age 20, limited formal work
+is allowed through registered apprenticeships or other permitted occupations, with guardian
+consent and limits on occupation and hours. Minors cannot independently enter employment
+contracts, and the employer or sponsor bears responsibility for them. The exact permitted jobs
+and restrictions remain open.
+
+Citizens other than Draconians are subject to an expensive annual tax. Their first payment is
+due on the first day of the month one year after coming of age, the month they turn 21. The
+amount increases each year for five years and then caps out; whether the increase continues
+beyond five years is undecided. The same cap-out period applies to all races other than
+Draconians.
 
 Non-human citizens pay a higher tax than humans. The king who instituted this policy intended
 to prevent non-humans from gaining dominance through their special abilities and greater access
@@ -340,8 +422,18 @@ Beginning with a citizen's second year of taxation, non-humans—including Draco
 exchange fees when exchanging Dungeon mana stones. These fees do not apply to items such as a
 shiny sword drop, which may instead be auctioned or traded.
 
-Bureaucracy records citizens' ages, coming-of-age dates, and other information. Those records
-create opportunities for spies to infiltrate, manipulate, or exploit the paperwork.
+Records & Census maintains the age and coming-of-age information used for the tax roster. The
+Royal Court has access to this census data. Revenue & Treasury calculates and tracks assessments
+centrally. Citizens may pay in installments during the year before the due date, but the full
+amount must be paid by the deadline.
+
+District Administrative Offices collect the payments and report them to Revenue & Treasury.
+Once the official ledger confirms a delinquent balance, the City Guard enforces the execution
+penalty immediately, without a separate court hearing. Exact billing notices, ledger checks,
+and enforcement procedures remain open.
+
+The bureaucracy's records of citizens' ages, coming-of-age dates, and other information create
+opportunities for spies to infiltrate, manipulate, or exploit the paperwork.
 
 Because mortality in town is high, loans require backing or collateral:
 
@@ -397,15 +489,27 @@ These are premises and tensions, not a finalized plot or prescribed resolution.
   currency conversion?
 - What are the three countries, and what are their political systems and relationships?
 - How do the kings of town and Below Town govern, and what is their relationship?
+- How do the fourteen District Administrative Offices map onto the currently described town
+  districts, and does Below Town have its own office?
 - What civic portfolios or local oversight roles can nobles hold under the hybrid administration?
 - Which offices exist in the Crown bureaucracy, and what qualifications govern advancement and
   appointment?
+- What are the detailed responsibilities of Food & Supply, Works & Water, Justice Administration,
+  and the Royal Household?
+- What entry documents and explorer IDs does the Dimension Square Inspection Office issue, and
+  what exceptions apply to unregistered or first-time adventurers?
+- What is the exact process for party registration, and which Guild services require it?
+- What is the Treasury's remittance price and funding process when the Guild sells mana stones?
+- What are the Guild's paid services, fees, storage and training offers, and recruitment costs?
+- What is the companionship spell's duration, price, and availability beyond the Guild?
+- What are the jurisdictions and oversight of the two covert offices and their divisions?
 - What is the City Guard's exact chain of command and jurisdiction?
 - How are district courts and the higher town court staffed, and what is the King's role in
   appeals or final review?
 - What is the exact age window in the Law of the Close Heir, and when/how is an heir formally
   named?
-- What is the age of majority, and what counts as having produced an heir?
+- Does the general coming-of-age status also determine majority for succession and regency, and
+  what counts as having produced an heir?
 - How are disputed births, legitimacy, and a child who dies shortly after birth verified?
 - How does the proposed three-of-five ducal regency condition fit the absolute monarchy and
   advisory Privy Council?
@@ -414,7 +518,8 @@ These are premises and tensions, not a finalized plot or prescribed resolution.
 - What are the King’s army size and composition, and what military activity is possible without
   town residents leaving?
 - Which feudal obligations are actually required of titled nobles?
-- What are the details of tax amounts, progression, enforcement, and the coming-of-age ceremony?
+- What are the exact tax amounts and increases, permitted work for minors, and tax notices and
+  enforcement procedures?
 - What institutions provide loans, and how do clan guarantees and collateral work?
 - How does the setting portray and apply the temples' shared doctrine on homosexuality?
 - How do water sources, sewers, and Below Town connect geographically?

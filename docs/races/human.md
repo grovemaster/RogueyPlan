@@ -9,10 +9,11 @@ Humans are the dominant race in the city. The King and the state administration 
 the beginning of the game, all nobles are human or Draconian, and most are human. Non-human
 citizens remain a discriminated minority with little influence over the exercise of power.
 
-Human privilege does not mean an easy life for ordinary humans. Citizens other than Draconians are subject to an expensive annual tax beginning at age 20;
-non-humans pay more than humans. The amount increases each year for five years before capping
-out, though whether that increase period may be longer remains undecided. Failure to pay
-results in execution.
+Human privilege does not mean an easy life for ordinary humans. Citizens other than Draconians
+are subject to an expensive annual tax. Citizens come of age in the month they turn 20, and the
+first tax payment is due on the first day of that month one year later. Non-humans pay more than
+humans. The amount increases each year for five years before capping out, though whether that
+increase period may be longer remains undecided. Failure to pay results in execution.
 
 The tax is a social and state system, not an innate human racial trait. Its due date, exchange
 fees, administration, and other rules are defined in 13 World & Narrative.

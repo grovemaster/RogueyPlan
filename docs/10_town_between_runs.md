@@ -27,6 +27,11 @@ from the Royal Army and noble household troops. District courts and a higher tow
 local justice. The proposed succession law, noble hierarchy, military structure, and further
 government details are documented in 13 World & Narrative.
 
+The Crown bureaucracy includes fourteen planned District Administrative Offices, which handle
+local administration and tax collection, and a Records & Census office that maintains citizen
+age and coming-of-age records. The fourteen-office count has not yet been reconciled with the
+town's current district map.
+
 ## The town as a living city
 
 Only a small portion of the population consists of adventurers who enter the dungeon. Most
@@ -67,8 +72,16 @@ district names, and visual design will be developed later.
 
 The town includes, at a high level:
 
-- **Adventurer's Guild:** Recruitment and party services, and the only legal buyer of mana
-  stones.
+- **Adventurer's Guild:** A Crown bureaucracy institution that handles recruitment and party
+  services and is the only legal buyer of mana stones. Party registration is persistent but not
+  legally required to enter the Dungeon; it is used by the Dimension Square Inspection Office
+  and required for some Guild services. First-time adventurers may enter without registration
+  and are registered when they return to cash out mana stones. Registration is practically
+  important for substantial mana-stone earnings and standard entry documents on later
+  expeditions.
+- **Dimension Square Inspection Office:** A standalone Crown agency that manages monthly
+  Dimension Square openings, entry documents, and explorer ID tags. It administers access rules
+  set by the King and uses Guild party-registration records for ordinary entry administration.
 - **Temple:** A location for religious or spiritual services, including the expensive removal of
   a character-bound essence.
 - **Holy Lands:** Race-specific communities and locations; access is restricted to members of
@@ -88,6 +101,23 @@ procedures, prices, eligibility, and limitations belong in later documents.
 
 Only the Adventurer's Guild may legally purchase mana stones. Mana stones are a major source of
 income and are sold to the Guild at the end of a dungeon run.
+
+The Guild calculates adventurer payments by total mana-stone weight using a fixed value per unit
+of weight, rather than a tier-by-tier price spread. Higher-tier stones weigh more and therefore
+yield a higher payment. The established non-human exchange fee is the stated exception. The
+Guild promptly sells purchased stones to the Treasury to replenish its payment funds, and also
+earns revenue from paid adventurer services. Guild income pays its employee salaries and
+operating costs; Guild employees such as clerks are distinct from adventurers. Exact Treasury
+remittance prices and Guild service fees remain undecided.
+
+Potential paid Guild services include recruitment, storage, training, registration, expedition
+services, and the companionship spell. Registration is required for certain services, with the
+exact list to be determined later.
+
+The Guild offers a **companionship spell** that ensures registered party members appear together
+when entering the Dungeon. Without the spell, adventurers are normally placed at random locations
+on Floor 1. It may be purchased for one expedition or prepaid for a chosen term, such as six
+months, to make it automatic during that period.
 
 Blacksmiths and merchants may purchase other forms of loot, but each kind of vendor may have
 limits based on its trade. For example, a blacksmith may buy weapons and armor, while a merchant
